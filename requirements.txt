@@ -1,0 +1,8 @@
+# Tested with Python 3.8.19. These are the exact versions the notebooks were last run with.
+numpy==1.24.4
+pandas==2.0.3
+scikit-learn==1.3.2
+imbalanced-learn==0.12.2
+matplotlib==3.7.5
+jupyterlab==4.1.8
+ipykernel==6.29.3

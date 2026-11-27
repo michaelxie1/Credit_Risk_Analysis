@@ -1,0 +1,3 @@
+technique,balanced_accuracy,high_risk_recall,high_risk_precision,high_risk_caught,high_risk_missed,low_risk_flagged
+Balanced Random Forest,0.7835541132343047,0.6781609195402298,0.03010204081632653,59,28,1901
+Easy Ensemble AdaBoost,0.9057616302258966,0.8735632183908046,0.06678383128295255,76,11,1062
